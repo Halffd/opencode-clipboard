@@ -1,0 +1,20 @@
+{
+  "name": "opencode-clipboard",
+  "version": "1.0.0",
+  "type": "module",
+  "main": "dist/index.js",
+  "exports": {
+    "./server": { "default": "./dist/index.js" },
+    "./tui": { "default": "./dist/tui.js" }
+  },
+  "peerDependencies": {
+    "@opencode-ai/plugin": "^1.4.7",
+    "@opentui/core": ">=0.1.99",
+    "@opentui/solid": ">=0.1.99",
+    "solid-js": ">=1.9.0"
+  },
+  "devDependencies": {
+    "@opencode-ai/plugin": "^1.14.18",
+    "solid-js": "^1.9.0"
+  }
+}

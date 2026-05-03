@@ -42,7 +42,7 @@ export default function ClipboardTuiPlugin(api: any) {
     const t = setTimeout(() => {
       setLeaderActive(false);
       setLeaderTimeout(null);
-    }, 2000);
+    }, 5000);
     setLeaderTimeout(t);
   }
 
@@ -138,23 +138,8 @@ export default function ClipboardTuiPlugin(api: any) {
     if (lineCount > threshold / 20 || bytes.length > threshold) {
       evt.preventDefault();
       evt.stopPropagation();
-
-      api.ui.dialog.push({
-        component: api.ui.DialogConfirm,
-        props: {
-          title: "Large Paste Detected",
-          message: `Paste is ${bytes.length} bytes / ${lineCount} lines.\nBig paste hiding is ON. Show full paste in textbox?`,
-          onConfirm: () => {
-            return true;
-          },
-          onCancel: () => {
-            const summary = text.slice(0, 200) + (text.length > 200 ? "..." : "");
-            copyToClipboard(summary);
-            toast(`Paste blocked. First 200 chars copied to clipboard. Toggle: Ctrl+X P`, "warning");
-            return false;
-          },
-        },
-      });
+      clipWrite(text);
+      toast(`Big paste blocked (${bytes.length}B, ${lineCount}L). Full content copied to clipboard. Ctrl+X P to allow.`, "warning");
     }
   });
 

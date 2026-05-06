@@ -1,4 +1,4 @@
 node_modules/
-dist/*.scm
-dist/*.wasm
-src/tui.tsx
+dist
+package.json.lock
+bun.lock

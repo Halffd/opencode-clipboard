@@ -4,17 +4,17 @@ Provides clipboard integration for OpenCode, allowing the AI agent to copy text 
 
 ## Features
 
-- **Cross-platform clipboard support** — xclip, xsel, wl-copy (Wayland), pbcopy/pbpaste (macOS), auto-detection
-- **Server-side tool** for the AI — copy text to clipboard, read from clipboard, toggle big-paste hiding, show status
+- **Cross-platform clipboard support** - xclip, xsel, wl-copy (Wayland), pbcopy/pbpaste (macOS), auto-detection
+- **Server-side tool** for the AI - copy text to clipboard, read from clipboard, toggle big-paste hiding, show status
 - **TUI keyboard shortcuts:**
-  - **Ctrl+C** (with text in input) — copies current textbox content to clipboard (instead of interrupt)
-  - **Ctrl+X** leader key — P = toggle big paste hiding, Q = copy input to clipboard
-- **Big paste interception** — when a paste exceeds the threshold, it is blocked from the input and copied to clipboard instead, with a warning toast
-- **Slash commands** — `/clipboard:toggle-hide`, `/clipboard:copy-input`
+  - **Ctrl+C** (with text in input) - copies current textbox content to clipboard (instead of interrupt)
+  - **Ctrl+X** leader key - P = toggle big paste hiding, Q = copy input to clipboard
+- **Big paste interception** - when a paste exceeds the threshold, it is blocked from the input and copied to clipboard instead, with a warning toast
+- **Slash commands** - `/clipboard:toggle-hide`, `/clipboard:copy-input`
 
 ## Installation
 
-Add the plugin to your `opencode.json`:
+In `opencode.json`:
 
 **From GitHub:**
 
@@ -38,7 +38,7 @@ Add the plugin to your `opencode.json`:
 
 ## Tool
 
-The `clipboard` tool is exposed with the following actions:
+`clipboard` tool actions:
 
 | Action | Description |
 |--------|-------------|
@@ -49,7 +49,7 @@ The `clipboard` tool is exposed with the following actions:
 
 ## Configuration
 
-Options can be set in `opencode.json` under the plugin config key:
+Config (in `opencode.json`):
 
 | Option | Default | Description |
 |--------|---------|-------------|

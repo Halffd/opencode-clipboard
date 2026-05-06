@@ -96,6 +96,7 @@ export default async function clipboardPlugin(input: any, options?: any) {
   };
 
   return {
+    id: "opencode-clipboard",
     config(cfg: any) {},
 
     tool: {

@@ -16,7 +16,17 @@ Provides clipboard integration for OpenCode, allowing the AI agent to copy text 
 
 In `opencode.json`:
 
-**From GitHub:**
+**npm/bun:**
+
+```json
+{
+  "plugin": [
+    "@Halffd/opencode-clipboard"
+  ]
+}
+```
+
+**GitHub:**
 
 ```json
 {
@@ -26,7 +36,7 @@ In `opencode.json`:
 }
 ```
 
-**From local path:**
+**Local:**
 
 ```json
 {
